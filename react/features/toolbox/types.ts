@@ -27,7 +27,6 @@ export type ToolbarButton = 'audiotranslation' |
     'etherpad' |
     'feedback' |
     'filesharing' |
-    'filmstrip' |
     'fullscreen' |
     'hangup' |
     'help' |
